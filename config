@@ -190,6 +190,6 @@ bar {
 }
 
 
-# To startup things
+# To start things
 
-exec -no-startu-id xwinwrap
+exec --no-startup-id xwinwrap
